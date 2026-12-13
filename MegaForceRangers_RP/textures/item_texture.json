@@ -1,0 +1,13 @@
+{
+  "format_version": "1.10.0",
+  "resource_pack_name": "MegaForceRangers",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "megaforce_mega_morpher": { "textures": "textures/items/diamond" },
+    "megaforce_legendary_morpher": { "textures": "textures/items/emerald" },
+    "megaforce_megazord_summoner": { "textures": "textures/items/nether_star" },
+    "megaforce_dragon_sword": { "textures": "textures/items/diamond_sword" },
+    "megaforce_phoenix_blaster": { "textures": "textures/items/crossbow_standby" },
+    "megaforce_snake_axe": { "textures": "textures/items/diamond_axe" }
+  }
+}

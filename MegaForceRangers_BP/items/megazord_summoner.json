@@ -1,0 +1,17 @@
+{
+  "format_version": "1.20.60",
+  "minecraft:item": {
+    "description": {
+      "identifier": "megaforce:megazord_summoner",
+      "menu_category": { "category": "equipment" }
+    },
+    "components": {
+      "minecraft:icon": { "textures": { "default": "megaforce_megazord_summoner" } },
+      "minecraft:display_name": { "value": "Megazord Summoner" },
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:rarity": "epic",
+      "minecraft:cooldown": { "category": "megazord", "duration": 5 }
+    }
+  }
+}
